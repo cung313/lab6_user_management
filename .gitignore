@@ -1,0 +1,22 @@
+# Flutter
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/build/
+**/.idea/
+**/*.iml
+
+# ASP.NET Core
+**/bin/
+**/obj/
+**/*.db
+**/*.db-shm
+**/*.db-wal
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
